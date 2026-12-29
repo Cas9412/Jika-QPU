@@ -1,7 +1,7 @@
 Jika-QPU
 
 Jika Chip B v2 - TRUE MARRIAGE QPU
-Author: Caspar Sait Jika, Port Moresby, PNG
+Author: Caspar Sait Jika, Madang, PNG
 
 Proof
 Simulator Result: {'00': 2069, '11': 2027}
